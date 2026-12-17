@@ -8,7 +8,7 @@ I’m an 19-year-old dev with a passion for building cool things, breaking into 
 
 ### 🛠️ Tech Stack
 
-- 💻 **Languages**: Python, Go, Typescript
+- 💻 **Languages**: Rust, Go, Typescript
 - 🧰 **Tools**: Neovim, Git, Docker, PostgreSQL, Linux
 - 🔌 **Concepts**: REST API's, Computer Architecture, Operating Systems, Object Oriented Programming
 
@@ -29,8 +29,8 @@ I’m an 19-year-old dev with a passion for building cool things, breaking into 
 
 ### 🧠 Learning Goals
 
-- 🧮 Deep dive into **Concurency** and **Machine Learning**
-- ⚡ Working on my **Python** and **C++**
+- 🧮 Deep dive into **Systems Programming** and **Machine Learning**
+- ⚡ Working on my **Rust** and **C++**
 ---
 
 ### 📬 Let’s Connect
