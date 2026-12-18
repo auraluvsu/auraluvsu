@@ -2,20 +2,20 @@
 
 🧑🏾‍💻 Software Engineer | 🇬🇧 based in London (but Canada always feels like home)
 
-I’m an 19-year-old dev with a passion for building cool things, breaking into tech, and learning in training. Currently deep diving into Machine learning — mainly with **Python** and **C++** — while cooking up projects that help me stand out as a junior developer.
+I’m an 19-year-old Software Engineer with a passion for building cool things and learning in training. Currently deep diving into Systems Programming — mainly with **Rust** and **C++** — and Machine Learning with **Python**, while cooking up projects that help me stand out as a junior developer.
 
 ---
 
 ### 🛠️ Tech Stack
 
-- 💻 **Languages**: Rust, Go, Typescript
-- 🧰 **Tools**: Neovim, Git, Docker, PostgreSQL, Linux
+- 💻 **Languages**: Rust, Go, Typescript, Python
+- 🧰 **Tools**: Neovim, Git, Docker, PostgreSQL, Linux, GCP
 - 🔌 **Concepts**: REST API's, Computer Architecture, Operating Systems, Object Oriented Programming
 
 ---
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=auraluvsu&theme=github_dark" />
-<img src="https://skillicons.dev/icons?i=python,go,cpp,ts,nodejs,postgresql,docker,git,neovim" />
+<img src="https://skillicons.dev/icons?i=python,rust,go,cpp,ts,nodejs,postgresql,docker,git,neovim,gcp,supabase" />
 
 ---
 
@@ -29,8 +29,8 @@ I’m an 19-year-old dev with a passion for building cool things, breaking into 
 
 ### 🧠 Learning Goals
 
-- 🧮 Deep dive into **Systems Programming** and **Machine Learning**
-- ⚡ Working on my **Rust** and **C++**
+- 🧮 Deep dive into **Systems Programming**, **Machine Learning** and **Blockchain Technology**
+- ⚡ Working on my **Rust**, **C++** and **Python**
 ---
 
 ### 📬 Let’s Connect
