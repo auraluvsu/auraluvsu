@@ -15,7 +15,7 @@ I’m an 19-year-old Software Engineer with a passion for building cool things a
 ---
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=auraluvsu&theme=github_dark" />
-<img src="https://skillicons.dev/icons?i=python,rust,go,cpp,ts,nodejs,postgresql,docker,git,neovim,gcp,supabase" />
+<img src="https://skillicons.dev/icons?i=python,rust,go,cpp,ts,postgresql,docker,git,neovim,gcp,supabase" />
 
 ---
 
@@ -31,6 +31,7 @@ I’m an 19-year-old Software Engineer with a passion for building cool things a
 
 - 🧮 Deep dive into **Systems Programming**, **Machine Learning** and **Blockchain Technology**
 - ⚡ Working on my **Rust**, **C++** and **Python**
+- 🌟 Creating stunning websites for clients as a **Freelance Developer**
 ---
 
 ### 📬 Let’s Connect
