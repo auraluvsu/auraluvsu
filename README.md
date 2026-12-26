@@ -23,7 +23,7 @@ I’m an 19-year-old Software Engineer with a passion for building cool things a
  
 - `Aurora`: A local, voice-driven personal AI assistant built to think alongside its user
 - `Aurora's Learning Course`: A course teaching anywhere from complete beginners to experienced programmers
-- `FT Services`: A responsive website for a well known forklift company
+- `Kinesis`: A 3d fighting game that has elemental disciplines as its power system
 
 ---
 
