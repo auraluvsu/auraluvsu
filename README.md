@@ -22,7 +22,7 @@ I’m an 19-year-old Software Engineer with a passion for building cool things a
 ### 🚧 Currently Working On
  
 - `Aurora`: A local, voice-driven personal AI assistant built to think alongside its user
-- `Aurora's Learning Course`: A course teaching anywhere from complete beginners to experienced programmers
+- `FC Coach`: A computer vision based machine built for tactical analysis of your FC 27 games and squads
 - `Kinesis`: A 3d fighting game that has elemental disciplines as its power system
 
 ---
