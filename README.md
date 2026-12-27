@@ -9,7 +9,7 @@ I’m an 19-year-old Software Engineer with a passion for building cool things a
 ### 🛠️ Tech Stack
 
 - 💻 **Languages**: Rust, Go, Typescript, Python
-- 🧰 **Tools**: Neovim, Git, Docker, PostgreSQL, Linux, GCP
+- 🧰 **Tools**: Neovim, Git, Docker, PostgreSQL, Linux, GCP, Vercel
 - 🔌 **Concepts**: REST API's, Computer Architecture, Operating Systems, Object Oriented Programming
 
 ---
