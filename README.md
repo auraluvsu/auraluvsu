@@ -2,7 +2,7 @@
 
 🧑🏾‍💻 Software Engineer | 🇬🇧 based in London (but Canada always feels like home)
 
-I’m a 19-year-old Software Engineer with a passion for building cool things. I went from writing small Go and Python programs to shipping backend services at a SaaS company, and now I build and run production systems for my own clients. Outside client work I'm deep diving into Systems Programming, mainly with **Rust** and **C++**, and Machine Learning with **Python**.
+I’m a 20-year-old Software Engineer with a passion for building cool things. I went from writing small Go and Python programs to shipping backend services at a SaaS company, and now I build and run production systems for my own clients. Outside client work I'm deep diving into Systems Programming, mainly with **Rust** and **C++**, and Machine Learning with **Python**.
 
 ---
 
